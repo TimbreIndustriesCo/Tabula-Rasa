@@ -13,7 +13,7 @@ All parts are through-hole. Reference designators match the silkscreen on the PC
 | 2 | R1, R2 | 330 Ω resistor, ¼ W | Current limiting for the bicolour button LEDs. |
 | 2 | D1, D2 | 3 mm LED, red | Output level meters (OUT L / OUT R). |
 | 2 | D3, D4 | 3 mm bicolour LED, red/green, **2-lead** | Button status LEDs. Use the 2-lead type, where the two colours are wired in reverse to each other, not the 3-lead type. |
-| 2 | SW1, SW2 | 6×6 mm through-hole tactile switch | The plunger has to fit the 3.3 mm hole in the panel and stand about 1–2 mm proud of it. Pick the switch height to match. |
+| 2 | SW1, SW2 | 6×6×15 mm through-hole tactile switch, 4-pin | The 15 mm version, with a long tapered plunger that pokes through the 3.3 mm panel hole and is used **without a cap**. Normal 6×6 caps don't fit it. As used on the prototype: [Amazon NL, B0DRJKX932](https://www.amazon.nl/dp/B0DRJKX932). |
 | 11 | MUX1–MUX8, ADC10–ADC12 | Alpha 9 mm vertical potentiometer, B10K (linear) | The type with the two mounting tabs. Choose the shaft style to suit your knobs. |
 | 14 | AudioInLeft, AudioInRight, AudioOutLeft, AudioOutRight, CV1–CV8, GATEIN1, GATEIN2 | Thonkiconn PJ398SM, 3.5 mm mono jack | |
 | 1 | U2 | Shrouded box header, 2×5, 2.54 mm (Eurorack 10-pin power) | Back of the PCB. |
